@@ -1,0 +1,18 @@
+{
+  "versionName": "1.0.32",
+  "versionCode": 132,
+  "minSupportedVersionCode": 1,
+  "apkUrl": "https://github.com/Bakedpotato32/altumcore-releases/releases/latest/download/AltumCore-latest.apk",
+  "sizeBytes": 13144695,
+  "sha256": "d4f73dc43c920921857adb5b19cc4a59fc3272eb96ca160ccc5be0d05278051e",
+  "publishedAt": "2026-12-25T13:34:43.777Z",
+  "changelog": [
+    "Doubt Solver Wall: Ask classmates with optional rough-work photo, anonymous-to-peers toggle, upvotes, and Mark as Solved.",
+    "Daily Streak, XP & Unlockable Avatar Frames with 1 free monthly Streak Freeze and daily check-in rewards.",
+    "Story Studio pre-publish music now plays smoothly with live progress bar, equalizer, and trim preview.",
+    "Instagram-style 24h Notes with instant tap-to-play music, live bubble preview, mood pills, and emoji reactions.",
+    "For You Music Hub with time-of-day mixes, deep 25+ track Auto-Radio, Album/Playlist & Artist sheets, and Play Next.",
+    "Smoother 60Hz Turbo display mode, instant cached tab switching, and seamless in-place Android APK updates."
+  ],
+  "releaseNotesUrl": "https://github.com/Bakedpotato32/altumcore-releases/releases/latest"
+}
