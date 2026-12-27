@@ -1,11 +1,11 @@
 {
-  "versionName": "1.0.34",
-  "versionCode": 134,
+  "versionName": "1.0.36",
+  "versionCode": 136,
   "minSupportedVersionCode": 1,
   "apkUrl": "https://github.com/Bakedpotato32/altumcore-releases/releases/latest/download/AltumCore-latest.apk",
-  "sizeBytes": 13444339,
-  "sha256": "a51d272b380997e304d96d1e21ea7c398395022a64c5bba65f55b4a7f92445ef",
-  "publishedAt": "2026-12-26T14:59:19.016Z",
+  "sizeBytes": 15377013,
+  "sha256": "f689570e67d495e7784beb1d08d950764dc422db79c68c696b6c0312a4cd8b46",
+  "publishedAt": "2026-12-27T06:12:46.007Z",
   "changelog": [
     "Doubt Solver Wall: Ask classmates with optional rough-work photo, anonymous-to-peers toggle, upvotes, and Mark as Solved.",
     "Daily Streak, XP & Unlockable Avatar Frames with 1 free monthly Streak Freeze and daily check-in rewards.",
