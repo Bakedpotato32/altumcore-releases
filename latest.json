@@ -1,18 +1,17 @@
 {
-  "versionName": "1.0.47",
-  "versionCode": 147,
+  "versionName": "1.0.48",
+  "versionCode": 148,
   "minSupportedVersionCode": 1,
   "apkUrl": "https://github.com/Bakedpotato32/altumcore-releases/releases/latest/download/AltumCore-latest.apk",
-  "sizeBytes": 18463402,
-  "sha256": "613ce19762b1d45860d1c77ba842cdec2f96128127befd62625f75dfa5268acb",
-  "publishedAt": "2026-12-29T20:32:28.987Z",
+  "sizeBytes": 18467816,
+  "sha256": "696c8e824b621b5b6065e906c95bbb5074e7f08c5c11bfb5799e6e8d18383dd0",
+  "publishedAt": "2026-12-31T00:07:04.857Z",
   "changelog": [
-    "Doubt Solver Wall: Ask classmates with optional rough-work photo, anonymous-to-peers toggle, upvotes, and Mark as Solved.",
-    "Daily Streak, XP & Unlockable Avatar Frames with 1 free monthly Streak Freeze and daily check-in rewards.",
-    "Story Studio pre-publish music now plays smoothly with live progress bar, equalizer, and trim preview.",
-    "Instagram-style 24h Notes with instant tap-to-play music, live bubble preview, mood pills, and emoji reactions.",
-    "For You Music Hub with time-of-day mixes, deep 25+ track Auto-Radio, Album/Playlist & Artist sheets, and Play Next.",
-    "Smoother 60Hz Turbo display mode, instant cached tab switching, and seamless in-place Android APK updates."
+    "PWA Music Hub Overhaul: Live JioSaavn (320kbps) & YT Music provider toggle with automatic cross-provider fallback and zero mock data.",
+    "Smarter For You & Auto-Radio: Session-rotated shelves, Mood & Language pills, Jump Back In, 40-track anti-repetition history, and Save/Clear Queue controls.",
+    "Full Player Polish: LRCLIB synced lyrics, 45m sleep timer preset, 0.8x–1.5x speed, fallback provider notice badge, and 4-cover playlist collages.",
+    "Ad-Free YouTube in Android App: PWA Video tab cleanly links to the APK for SponsorBlock, offline HD downloads, background play, and landscape controls.",
+    "Unified App Updates: Real What's New changelog and one-tap Check for Updates now appear alongside every APK download button."
   ],
   "releaseNotesUrl": "https://github.com/Bakedpotato32/altumcore-releases/releases/latest"
 }
